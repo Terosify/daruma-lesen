@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+# Die Wortdatei enthält Buchtexte und bleibt privat.
+daruma-lesen-wortdatei*
