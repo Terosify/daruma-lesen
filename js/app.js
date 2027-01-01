@@ -18,7 +18,7 @@ const DARUMA = '../daruma-karten/';
 let meldUhr;
 function melde(text, knopf, tun, dauer = 5000) {
   const d = document.createElement('div'); d.append(Object.assign(document.createElement('span'), { textContent: text }));
-  if (knopf) { const b = Object.assign(document.createElement('button'), { textContent: knopf }); b.onclick = () => { $('#meldung').replaceChildren(); tun(); }; d.append(b); }
+  if (knopf) { const b = Object.assign(document.createElement('button'), { textContent: knopf }); b.onclick = (e) => { e.stopPropagation(); $('#meldung').replaceChildren(); tun(); }; d.append(b); }
   d.onclick = () => $('#meldung').replaceChildren(); $('#meldung').replaceChildren(d); clearTimeout(meldUhr);
   if (dauer) meldUhr = setTimeout(() => $('#meldung').replaceChildren(), dauer);
 }

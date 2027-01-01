@@ -1,6 +1,6 @@
 // Hält die App offline bereit. Bei jeder Änderung an der App VERSION erhöhen.
 // Namen dürfen nicht mit „daruma-“ beginnen: Daruma Karten räumt unter derselben Adresse alle solchen Zwischenspeicher auf.
-const VERSION = '1';
+const VERSION = '2';
 const HUELLE = 'lesen-huelle-' + VERSION, TEILE = 'lesen-teile-1', BUECHER = 'lesen-buecher-1';
 const DATEIEN = ['./', 'index.html', 'stil.css', 'manifest.webmanifest', 'js/app.js', 'js/daten.js', 'js/leser.js', 'js/postfach.js', 'js/bilder.js',
   'data/katalog.json', 'data/geschichten.json', 'data/daruma-grund.json', 'vendor/pdfjs/pdf.min.mjs', 'vendor/pdfjs/pdf.worker.min.mjs', 'vendor/pdfjs/liste.json',
